@@ -1,0 +1,10 @@
+[
+  {"id": 1, "q": "What is the minimum safe distance for hot work with flammable gases?", "expected_keywords": ["hot work", "flammable", "distance"]},
+  {"id": 2, "q": "What PPE is recommended when handling acids?", "expected_keywords": ["PPE", "acid", "corrosive"]},
+  {"id": 3, "q": "Describe lockout-tagout steps for maintenance.", "expected_keywords": ["lockout", "tagout", "isolation"]},
+  {"id": 4, "q": "What does ISO 13849-1 say about PLd?", "expected_keywords": ["ISO 13849-1", "PLd"]},
+  {"id": 5, "q": "How often should pressure vessels be inspected?", "expected_keywords": ["pressure vessel", "inspection"]},
+  {"id": 6, "q": "What is the safe operating temperature for hydraulic presses?", "expected_keywords": ["hydraulic", "temperature", "press"]},
+  {"id": 7, "q": "What are the steps after a chemical spill?", "expected_keywords": ["spill", "cleanup", "decontamination"]},
+  {"id": 8, "q": "When is a machine guard considered adequate?", "expected_keywords": ["guard", "adequate", "access"]}
+]

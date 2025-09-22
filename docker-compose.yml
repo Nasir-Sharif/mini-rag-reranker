@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  mini-rag:
+    build: .
+    container_name: mini-rag
+    restart: unless-stopped
+    ports:
+      - "9000:9000"        # host:container
+    volumes:
+      - ./data/pdfs:/app/data/pdfs:ro      # mount your PDFs into container (read-only)
+      - ./db:/app/db                       # persist sqlite and faiss files
+      - ./models:/app/models               # persist learned model
+    environment:
+      - PYTHONUNBUFFERED=1
+    tty: true

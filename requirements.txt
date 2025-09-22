@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu
+numpy
+pdfplumber
+fastapi
+uvicorn[standard]
+rank_bm25
+scikit-learn
+python-multipart
+rank-bm25
